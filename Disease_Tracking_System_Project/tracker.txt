@@ -1,0 +1,8 @@
+Name           Last Name      Age  Gender  ID        Blood     Illnesses                          
+----------------------------------------------------------------------------------
+Ayse           Demir          45   F       67890     B-        Asthma,                         
+Mehmet         Yilmaz         22   M       11223     AB+       Migraine, Allergy,              
+Zeynep         Acar           35   F       33445     O-        Hypertension, Diabetes, 
+ay e           mmm            23   k       98765     b-        ishal, diyabet, refl ,             
+ayse           gsi            12   f       09876     ab        refl,                             
+ayse           ‡akir          24   f       87654     ab+       refl,                             
